@@ -14,10 +14,11 @@ cd patas-em-jogo
 vp install
 ```
 
-No MySQL, criar o banco rodando o arquivo `database/schema.sql`:
+No MySQL, criar o banco e colocar os dados de exemplo:
 
 ```
 SOURCE database/schema.sql;
+SOURCE database/seed.sql;
 ```
 
 Copiar o arquivo `.env.example` e renomear a cópia para `.env`.
